@@ -1,0 +1,41 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    color: white;
+}
+
+.container {
+    padding: 25px;
+}
+
+/* Table Styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    color: black;
+    border-radius: 10px;
+    overflow: hidden;
+    table-layout: fixed; /* ⭐ IMPORTANT */
+}
+
+th, td {
+    padding: 10px;
+    text-align: center;
+    word-wrap: break-word; /* ⭐ IMPORTANT */
+    overflow: hidden;
+}
+/* Button */
+button, a {
+    padding: 8px 12px;
+    background: #ff9800;
+    color: white;
+    border: none;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+    a:hover, button:hover {
+        background: #e68900;
+    }

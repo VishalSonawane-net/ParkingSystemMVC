@@ -1,0 +1,26 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - ParkingSystemMVC</title>
+    <script type="importmap"></script>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/ParkingSystemMVC.styles.css" asp-append-version="true" />
+</head>
+<body>
+    <nav style="background:#111; padding:15px; color:white; display:flex; justify-content:space-between;">
+        <h2>🚗 Smart Parking</h2>
+        <div>
+            <a href="/Parking/Report" style="color:white; margin-left:20px;">Reports</a>
+            <a href="/Parking" style="color:white; margin-right:20px;">Dashboard</a>
+            <a href="/Parking/Create" style="color:white;">Add Vehicle</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        @RenderBody()
+    </div>
+</body>
+</html>

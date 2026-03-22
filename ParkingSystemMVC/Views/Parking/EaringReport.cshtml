@@ -1,0 +1,19 @@
+﻿<h2>📊 Earnings Report</h2>
+
+<form method="get">
+    <select name="days" onchange="this.form.submit()">
+        <option value="1">Last 1 Day</option>
+        <option value="7">Last 7 Days</option>
+        <option value="30">Last 30 Days</option>
+    </select>
+</form>
+
+<br>
+
+<div style="background:white; color:black; padding:20px; border-radius:10px; width:300px;">
+    <h3>Total Vehicles</h3>
+    <h2>@Model.TotalVehicles</h2>
+
+    <h3>Total Earnings</h3>
+    <h2>₹ @Model.TotalEarnings</h2>
+</div>

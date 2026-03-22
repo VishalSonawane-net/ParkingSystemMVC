@@ -1,0 +1,23 @@
+﻿<h2>Add Vehicle</h2>
+
+<form method="post" style="background:white; padding:20px; border-radius:10px; width:300px; color:black;">
+    
+    <input type="text" id="vehicleNumber" name="VehicleNumber"
+           placeholder="Vehicle Number" required
+           style="width:100%; margin-bottom:10px; padding:8px;"
+           oninput="convertToUpper()" />
+
+    <select name="VehicleType" style="width:100%; margin-bottom:10px; padding:8px;">
+        <option>Bike</option>
+        <option>Car</option>
+    </select>
+
+    <button type="submit">Submit</button>
+</form>
+
+<script>
+    function convertToUpper() {
+        let input = document.getElementById("vehicleNumber");
+        input.value = input.value.toUpperCase();
+    }
+</script>

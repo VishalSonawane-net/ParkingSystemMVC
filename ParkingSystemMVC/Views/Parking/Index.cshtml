@@ -1,0 +1,31 @@
+﻿<h2>Parking List</h2>
+
+<a href="/Parking/Create">Add Vehicle</a>
+
+<table border="1">
+    <tr>
+        <th>Vehicle</th>
+        <th>Type</th>
+        <th>Entry</th>
+        <th>Exit</th>
+        <th>Charges</th>
+        <th>Action</th>
+    </tr>
+
+    @foreach (var item in Model)
+    {
+        <tr>
+            <td>@item.VehicleNumber</td>
+            <td>@item.VehicleType</td>
+            <td>@item.EntryTime</td>
+            <td>@item.ExitTime</td>
+            <td>@item.Charges</td>
+            <td>
+                @if (item.ExitTime == null)
+                {
+                    <a href="/Parking/Exit/@item.Id">Exit</a>
+                }
+            </td>
+        </tr>
+    }
+</table>
